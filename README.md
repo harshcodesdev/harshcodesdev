@@ -26,6 +26,7 @@ Delivered software for **10+ clients** across education, healthcare, finance, an
 
 | Project | Engineering detail |
 | :--- | :--- |
+| [Sisyphus](https://github.com/harshcodesdev/Sisyphus) | Self-hosted job search agent that collects live startup openings, matches them to your profile, and drafts personalized emails to founders for your review. |
 | [RemoteX](https://github.com/harshcodesdev/RemoteX) | Self-hosted remote desktop: a Node.js host agent, Socket.IO relay, and browser viewer. Screen frames go out; mouse and keyboard input come back. |
 | [ScrrblIX](https://github.com/harshcodesdev/scrrblIX) | Multiplayer drawing game in Go and Next.js. A custom **12-byte binary stroke protocol** cuts per-stroke payload size by **more than 6×** compared with JSON. |
 | [Flow AI](https://github.com/harshcodesdev/flow-ai) | Team-built AI marketing workflow. I owned generative AI, retrieval, system architecture, and API orchestration. **TechSprint 2nd runner-up.** |
